@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.0] - 2026-12-08
+
+Stable 1.0 release, no functional changes since 1.0.0-rc.11. Highlights,
+details in the release candidate entries below: sidebar panel „Zeitwerk“ for
+all editing (admin users), slimmer card for display and control with
+„In Zeitwerk bearbeiten“ links, storage schema 3.
+
+### Changed
+- Tested against Home Assistant 2026.12.1 (minimum stays 2026.11.0).
+
 ## [1.0.0-rc.11] - 2026-11-17
 
 ### Changed

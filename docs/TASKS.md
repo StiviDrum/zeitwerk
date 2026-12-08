@@ -202,7 +202,7 @@ Tick boxes as you go (`- [x]`). Add short notes/findings under a task when usefu
 - [x] Brand assets: shipped locally in `brand/` (brands repo closed for custom integrations since HA 2026.3)
   - 2026-11-04: Steven's icon/logo (SVG) in `docs/brand/`; PNGs (icon 256/512, logo 360×128/720×256, light + dark lettering) rendered with Inter and shipped in `custom_components/zeitwerk/brand/` – HA 2026.10 serves local branding of custom integrations (verified: icon on the integrations page). Not yet submitted to home-assistant/brands (HACS list icon) – needs Steven's OK.
 - [ ] HACS default repository submission checklist (ask Steven before submitting)
-- [ ] Release v1.0.0
+- [x] Release v1.0.0 (2026-12-08, same code as rc.11)
 
 ## Resume points and resume button (2026-11-14)
 
